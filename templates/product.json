@@ -114,6 +114,9 @@
         "collapsible_tab_GRtcqw",
         "little_faq"
       ],
+      "custom_css": [
+        ".shopify-product-form:has(option[value=\"9663853363539\"]:only-child) .nara-purchase > p:first-child {display: none;}"
+      ],
       "settings": {
         "enable_purchase": true,
         "show_price": true,
